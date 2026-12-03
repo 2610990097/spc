@@ -1,19 +1,33 @@
-/*Convert days into years, weeks and days
-Write a C program to input number of days from user and convert it to years, weeks and days.
+/*Reverse a 4 digit number bookmark_border
+Write a program to reverse a 4 digit number.
 
-You can ignore the concept of leap year in this question.
+Input
 
-Input Format
+Each test case will contain a number n where 1000<=n<=9999.
+Output
 
-Each test case contains an integer denoting total number of days.
-Output Format
-
-Print the diameter years, weeks and days separated by space.
+For each input case, calculate and print the reverse of the number.
 Sample Input
 
-399
+1234
 Sample Output
 
-1 4 6*/
+4321*/
+#include <stdio.h>
+/* Include other headers as needed */
+int main(){
+    int a,b,c,d,e;
+scanf("%d",&a);
+b=a%10;
+a=a/10;
+c=a%10;
+a=a/10;
+d=a%10;
+a=a/10;
+e=b*1000+c*100+d*10+a;
+//For each input case, calculate and print the reverse of the number.
+printf("%d",e);
+    return 0;
+}
 
 
